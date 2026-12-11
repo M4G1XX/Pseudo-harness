@@ -1,6 +1,6 @@
-# HunterIA — Intelligent, stealthy web pentest orchestrator
+# Pseudo-pré harness Intelligent, stealthy web pentest orchestrator
 
-**HunterIA** is a modular pipeline that combines a headless browser explorer, network capture, AI-driven command generation and controlled execution of detection tools.
+This is a modular pipeline that combines a headless browser explorer, network capture, AI-driven command generation and controlled execution of detection tools.
 The project’s goal is to reduce noise and false positives produced by traditional scanners by *targeting relevant endpoints* and *reusing existing mature tools* for detection rather than re-implementing their functionality.
 
 ---
